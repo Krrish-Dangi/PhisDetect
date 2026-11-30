@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+nltk
+joblib
+matplotlib
+shap
+lime
+fastapi
+uvicorn
+pydantic
+jupyter
+kagglehub
+ucimlrepo
+python-docx
